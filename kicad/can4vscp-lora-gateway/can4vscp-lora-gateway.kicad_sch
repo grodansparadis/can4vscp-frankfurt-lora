@@ -1,0 +1,182 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "da946ecb-53cb-4099-82b1-8a8cdac70a8b")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 77.47 25.4)
+		(size 34.29 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "29340ed9-234c-42c0-9e27-b6ffe93cec2f")
+		(property "Sheetname" "CAN4VSCP"
+			(at 77.47 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can4vscp.kicad_sch"
+			(at 77.47 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "can4vscp-lora-gateway"
+				(path "/da946ecb-53cb-4099-82b1-8a8cdac70a8b"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 25.4)
+		(size 33.02 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2b0edf17-8d5b-4051-a202-2376a799a287")
+		(property "Sheetname" "LoRa"
+			(at 123.19 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lora.kicad_sch"
+			(at 123.19 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "can4vscp-lora-gateway"
+				(path "/da946ecb-53cb-4099-82b1-8a8cdac70a8b"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 57.15)
+		(size 39.37 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b6f19c22-e0d4-4d60-9cae-920fbbf54625")
+		(property "Sheetname" "Power"
+			(at 31.75 56.4384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 31.75 79.3246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "can4vscp-lora-gateway"
+				(path "/da946ecb-53cb-4099-82b1-8a8cdac70a8b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 25.4)
+		(size 38.1 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f0c34346-92a0-4d2c-8e94-36696c3492b7")
+		(property "Sheetname" "CPU"
+			(at 30.48 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "cpu.kicad_sch"
+			(at 30.48 45.0346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "can4vscp-lora-gateway"
+				(path "/da946ecb-53cb-4099-82b1-8a8cdac70a8b"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
